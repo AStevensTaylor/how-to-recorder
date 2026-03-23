@@ -47,7 +47,7 @@
 		"gulp": "^5.0.0",
 		"gulp-zip": "^6.0.0",
 		"happy-dom": "^20.4.0",
-		"typescript": "^5.2.2",
+		"typescript": "^6.0.2",
 		"vite": "^5.4.10"
 	}
 }
